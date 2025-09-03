@@ -1,0 +1,7 @@
+/* src/index.css or src/App.css */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap');
+
+/* You might want to apply it globally or to specific elements */
+body {
+  font-family: 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
+}
